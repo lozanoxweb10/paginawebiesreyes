@@ -1,0 +1,132 @@
+/* ESTILO GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* CABECERA */
+header {
+    background-color: #003366;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header img {
+    height: 60px;
+    margin-right: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* IMAGEN PRINCIPAL */
+.hero {
+    width: 100%;
+    height: 250px;
+    background-image: url('https://via.placeholder.com/1200x250');
+    background-size: cover;
+    background-position: center;
+}
+
+/* MENÚ */
+nav {
+    background-color: #0055a5;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #003f7f;
+}
+
+/* CONTENIDO */
+.content {
+    padding: 20px;
+    background: white;
+}
+
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+/* FOOTER */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.hero {
+    width: 100%;
+    height: 250px;
+    background-image: url('fotoweb.jpg'); /* tu imagen */
+    background-size: cover;
+    background-position: center;
+}
+
+#centro img{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: maroon 7px double;
+}
+
+#inicio img{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+#inicio img {
+  border: 5px double orange ;
+}
+
+#departamentos h2 {
+    color: green;
+}
+#departamentos h3 {
+    color: blue;
+}
+
+#departamentos img {
+     display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: 6px green double;
+}
+
+th {
+    background-color: pink;
+}
+
+td {
+    background-color: aqua;
+}
