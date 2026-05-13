@@ -15,6 +15,7 @@ Este proyecto contiene el código fuente de la página web del instituto, creada
 
 - HTML5  
 - Imágenes de internet   
-- JavaScript  
+- JavaScript
+- CSS 
 
 
